@@ -1,4 +1,4 @@
-// import 'dotenv/config';
+import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import authRoutes from './routes/auth.rotes.js';
@@ -33,7 +33,7 @@ app.use('/api/users', userRoutes);
 app.use('/api', salonRoutes);
 
 app.listen(PORT, () => {
-  console.log(`Сервер успешно запущен: http://localhost:${PORT}`);
+  console.log(`Сервер успішно запущено: http://localhost:${PORT}`);
 });
 
 //auth
